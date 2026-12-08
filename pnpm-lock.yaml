@@ -65,7 +65,7 @@ importers:
         version: 3.0.69(zod@4.6.7)
       '@ai-sdk/openai':
         specifier: ^3.0.53
-        version: 3.0.147(zod@4.6.7)
+        version: 3.0.148(zod@4.6.7)
       ai:
         specifier: 6.0.158
         version: 6.0.158(zod@4.6.7)
@@ -1947,8 +1947,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/openai@3.0.147':
-    resolution: {integrity: sha512-OBogVZLOdS6TXjSi6l4hEVgWkC2ijCkSvffGLW2FT9oSYBu9frvsvkh+U3sWFM5OpxqScNpehQAahOp/Qs1kRA==}
+  '@ai-sdk/openai@3.0.148':
+    resolution: {integrity: sha512-iTVC57ucVys8xlezAOyWDVM3QYqMELuVT0T7QO4GXVC2gW8zdZJW4zCV/BlCpPqQENIFSNUEK1YOHxl/WOAXRw==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -12074,7 +12074,7 @@ snapshots:
       pkce-challenge: 5.0.1
       zod: 4.6.7
 
-  '@ai-sdk/openai@3.0.147(zod@4.6.7)':
+  '@ai-sdk/openai@3.0.148(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
