@@ -1821,7 +1821,7 @@ runtime. The CRUD routes are one shared implementation
 
 **Deployment topology:** Cloudflare fires the tick from wrangler
 `triggers.crons` (the platform invokes `scheduled()` per minute). Hosted
-prod on Workers Free shares **one** minute cron on the main worker —
+prod on Workers Free shares **one** minute cron on the main worker (the 6-hourly telemetry phone-home is dispatched from that tick at 00/06/12/18 UTC) —
 integrations Linear dispatch + Telegram idle sweep ride it via
 `POST /internal/cron/tick` over the service binding (a second wrangler
 trigger fails deploy with CF API 10072). The self-host

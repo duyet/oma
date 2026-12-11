@@ -187,8 +187,7 @@ export function buildCfScheduler(env: Env): CfScheduler {
     });
 
     // Anonymous install / deployment phone-home (every 6h by default —
-    // `0 */6 * * *` is added to wrangler `triggers.crons` so the scheduled()
-    // dispatcher fires it). Opt-out via OMA_TELEMETRY_DISABLED / OMA_TELEMETRY=0
+    // scheduled() dispatches it from the single minute trigger at 00/06/12/18 UTC). Opt-out via OMA_TELEMETRY_DISABLED / OMA_TELEMETRY=0
     // / DO_NOT_TRACK. The stable instance id lives in a single-row MAIN_DB
     // table (a Worker has no filesystem to persist one). Fully best-effort +
     // wrapped in try/catch — never throws into the scheduler.

@@ -195,7 +195,7 @@
   },
 
   "triggers": {
-    "crons": ["* * * * *", "0 */6 * * *"]
+    "crons": ["* * * * *"]
   },
 
   // ─────────────────────────────────────────────────────────────────────
@@ -287,7 +287,7 @@
       // deploy currently fails with 10072 when the account is already at the
       // free ceiling (other workers share the budget). Live worker already
       // has its schedules; re-add after Workers Paid:
-      // "triggers": { "crons": ["* * * * *", "0 */6 * * *"] }
+      // "triggers": { "crons": ["* * * * *"] }  (6-hourly jobs ride the minute tick)
       // Integrations does not declare a prod cron — main's minute tick
       // fans out to POST /internal/cron/tick over the service binding.
     },
