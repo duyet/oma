@@ -1228,6 +1228,8 @@ app.all("/github-setup/*", async (c) => {
   return c.env.INTEGRATIONS.fetch(c.req.raw);
 });
 
+const SIX_HOURLY_CRON = "0 */6 * * *";
+
 export default {
   fetch: app.fetch,
   // Cron entry — wrangler `triggers.crons` ticks every minute (`* * * * *`).
@@ -1237,8 +1239,15 @@ export default {
   // doesn't block the runtime.
   async scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
     const scheduler = buildCfScheduler(env);
+    // Hosted prod declares ONE wrangler trigger (`* * * * *`, Workers Free
+    // 5-cron cap), so the 6-hourly phone-home job (`0 */6 * * *`) is
+    // dispatched off the minute tick instead of its own trigger.
+    const at = new Date(controller.scheduledTime);
+    const sixHourly =
+      at.getUTCMinutes() === 0 && at.getUTCHours() % 6 === 0 && controller.cron === "* * * * *";
     for (const job of scheduler.list()) {
-      if (job.cron !== controller.cron) continue;
+      const due = job.cron === controller.cron || (sixHourly && job.cron === SIX_HOURLY_CRON);
+      if (!due) continue;
       ctx.waitUntil(
         Promise.resolve(job.handler()).catch((err) => {
           logError({ op: `cron.${job.name}`, err }, `cron job ${job.name} failed`);
