@@ -13,7 +13,11 @@ on:
     workflows: [CI]
     types: [completed]
 
+# actions: write lets the job dispatch the deploy workflows after a merge.
+# GITHUB_TOKEN merges do not fire `on: push`, so without the dispatch below a
+# merged PR never deploys (workflow_dispatch is the documented exception).
 permissions:
+  actions: write
   contents: write
   pull-requests: write
 
@@ -123,4 +127,51 @@ jobs:
                 return;
               }
               throw err;
+            }
+
+            // The merge above used GITHUB_TOKEN, so GitHub will not start the
+            // `on: push` deploy workflows for it. Dispatch the ones whose
+            // path filter matches the files this PR changed.
+            const { workflowsToDispatch } = await import(
+              pathToFileURL(
+                path.join(process.env.GITHUB_WORKSPACE, "scripts/deploys-for-changed-files.mjs"),
+              ).href,
+            );
+            const fs = require("fs");
+            const workflowDir = path.join(process.env.GITHUB_WORKSPACE, ".github/workflows");
+            const deployWorkflows = fs
+              .readdirSync(workflowDir)
+              .filter((f) => /^deploy-.*\.yml$/.test(f))
+              .map((name) => ({
+                name,
+                yaml: fs.readFileSync(path.join(workflowDir, name), "utf8"),
+              }));
+            const changedFiles = (
+              await github.paginate(github.rest.pulls.listFiles, {
+                owner,
+                repo,
+                pull_number: prNumber,
+                per_page: 100,
+              })
+            ).flatMap((f) => [f.filename, f.previous_filename].filter(Boolean));
+            const toDispatch = workflowsToDispatch(deployWorkflows, changedFiles);
+            core.info(
+              `PR #${prNumber} changed ${changedFiles.length} file(s); dispatching: ${toDispatch.join(", ") || "none"}`,
+            );
+            const failed = [];
+            for (const workflow_id of toDispatch) {
+              try {
+                await github.rest.actions.createWorkflowDispatch({
+                  owner,
+                  repo,
+                  workflow_id,
+                  ref: context.payload.repository.default_branch,
+                });
+              } catch (err) {
+                failed.push(workflow_id);
+                core.error(`dispatch ${workflow_id} failed: ${err.message}`);
+              }
+            }
+            if (failed.length > 0) {
+              core.setFailed(`PR #${prNumber} merged but could not dispatch: ${failed.join(", ")}`);
             }

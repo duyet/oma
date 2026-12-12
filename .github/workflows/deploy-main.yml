@@ -105,7 +105,19 @@ jobs:
 
       - name: Post-deploy health check
         run: |
-          curl -fsS --retry 5 --retry-delay 10 --max-time 15 https://app.oma.duyet.net/health
+          # Print the response body on failure: the worker's boot-secret gate
+          # answers 503 with the reason (e.g. "Refusing to start: ... still set
+          # to a placeholder value"), which `curl -f` would otherwise hide.
+          for attempt in 1 2 3 4 5 6; do
+            code=$(curl -sS --max-time 15 -o /tmp/health.body -w '%{http_code}' \
+              https://app.oma.duyet.net/health || true)
+            [ "$code" = "200" ] && break
+            echo "health attempt $attempt: HTTP $code"
+            cat /tmp/health.body 2>/dev/null || true
+            echo
+            [ "$attempt" = "6" ] && exit 1
+            sleep 10
+          done
           # Confirm the browser-vm host page is the fixed serial-ready build
           # (not a stale cache of the pre-fix linux.iso defaults).
           curl -fsS --retry 3 --max-time 20 https://app.oma.duyet.net/sandbox-tab \
