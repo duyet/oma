@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.11](https://github.com/duyet/oma/compare/root-v0.1.10...root-v0.1.11) (2026-12-12)
+
+
+### 🐛 Bug Fixes
+
+* **ci:** dispatch deploy workflows after automerge ([#550](https://github.com/duyet/oma/issues/550)) ([aecbe74](https://github.com/duyet/oma/commit/aecbe7475588adaf09d5c8253fdfd425a63a19a7))
+
 ## [0.1.10](https://github.com/duyet/oma/compare/root-v0.1.9...root-v0.1.10) (2026-11-21)
 
 
