@@ -178,7 +178,7 @@ agentSandbox:
     # alpine/k8s:<k8s-major>, or Bitnami's paid Secure registry).
     image:
       repository: bitnamilegacy/kubectl
-      tag: "1.31"
+      tag: "1.33"
     serverSideApply: true
 
 # The daemon is a headless outbound WebSocket client — no HTTP port, no
