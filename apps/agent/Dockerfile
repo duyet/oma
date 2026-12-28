@@ -9,7 +9,7 @@
 # at runtime — the sandbox container stays alive for the session, so the
 # one-time install cost is acceptable.
 
-FROM docker.io/cloudflare/sandbox:0.9.1
+FROM docker.io/cloudflare/sandbox:0.12.14
 
 ENV DEBIAN_FRONTEND=noninteractive
 
