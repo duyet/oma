@@ -13,6 +13,6 @@ dependencies:
   # render nothing from it.
   - name: helm-chart          # OpenShell's chart name (its Chart.yaml `name`)
     repository: oci://ghcr.io/nvidia/openshell
-    version: 0.0.97
+    version: 0.1.9
     condition: openshell.enabled
     alias: openshellGateway
