@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.13](https://github.com/duyet/oma/compare/root-v0.1.12...root-v0.1.13) (2027-01-01)
+
+
+### ✨ Features
+
+* **web:** put the sand pile on the share card ([a08101f](https://github.com/duyet/oma/commit/a08101f33f106f2388e3a8cbf54e5c20cd745c1d))
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @ai-sdk/anthropic to v3.0.150 ([#554](https://github.com/duyet/oma/issues/554)) ([099ab70](https://github.com/duyet/oma/commit/099ab70849b8420da5a80b64af6c81230bc0b0df))
+
 ## [0.1.12](https://github.com/duyet/oma/compare/root-v0.1.11...root-v0.1.12) (2027-01-01)
 
 
