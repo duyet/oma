@@ -8,8 +8,7 @@ Static files served at the site root.
 |---|---|
 | `logo.svg` | Brand wordmark — header logo + SVG favicon |
 | `logo.png` | Brand wordmark, rasterized at 950×610. Used as JSON-LD `Organization.logo` since Google rejects SVG there. |
-| `og-default.svg` | Source for `og-default.png` (1200×630 OG card) |
-| `og-default.png` | Open Graph default image (1200×630) — referenced by `Base.astro` `og:image` |
+| `og-default.png` | Open Graph default image (1200×630) — referenced by `Base.astro` `og:image`. A painting: `npm run sites` in [duyet/art-engine](https://github.com/duyet/art-engine) draws it and the console's `og.png`. |
 | `apple-touch-icon.png` | 180×180 iOS home-screen icon |
 | `favicon-512.png` / `favicon-192.png` / `favicon-32.png` / `favicon-16.png` | PWA + browser favicons |
 | `favicon.ico` | Multi-res ICO (16/32/48) — the path Google's favicon crawler checks first. Without one, Google falls back to a generic placeholder on the SERP. |
@@ -26,9 +25,6 @@ cd apps/web/public
 
 # Brand logo (Google JSON-LD Organization.logo — must be PNG, not SVG)
 rsvg-convert -w 950 -h 610 logo.svg -o logo.png
-
-# OG card
-rsvg-convert -w 1200 -h 630 og-default.svg -o og-default.png
 
 # Favicons. `_favicon-square.svg` is a thin wrapper that centers
 # `logo.svg` (the canonical brand mark) inside a 512×512 frame with

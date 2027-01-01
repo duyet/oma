@@ -103,7 +103,7 @@ Validate after deploy:
 - Pagination on `/blog/`
 - Categories / tag pages (would help long-tail SEO once content > ~30 posts)
 - Newsletter signup
-- **og-default.png** — referenced in Base.astro but not committed. Drop a 1200×630 PNG at `public/og-default.png` before launch. Or wire up per-post OG image generation via `astro-og-canvas` / `satori-html` (build-time, no runtime cost) — the `BlogPostSchemaInput.image` field already supports per-post overrides.
+- **og-default.png** — the default share card, referenced in Base.astro. Per-post images: wire up `astro-og-canvas` / `satori-html` (build-time, no runtime cost) — the `BlogPostSchemaInput.image` field already supports per-post overrides.
 - Pagefind static search (`pnpm add pagefind` + post-build script). The `WebSite` JSON-LD already has the `SearchAction` stub.
 
 These are deliberate omissions — add when content volume justifies.
