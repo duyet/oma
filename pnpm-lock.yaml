@@ -301,7 +301,7 @@ importers:
         version: 1.0.2(react@19.2.5)(supports-color@10.2.2)
       '@streamdown/mermaid':
         specifier: ^1.0.3
-        version: 1.0.3(react@19.2.5)
+        version: 1.0.6(react@19.2.5)
       '@tanstack/react-query':
         specifier: ^5.107.1
         version: 5.107.1(@types/react@19.2.14)(react@19.2.5)
@@ -6921,8 +6921,8 @@ packages:
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
-  '@streamdown/mermaid@1.0.3':
-    resolution: {integrity: sha512-TgdL9Evm4CiaBaADjQVCaXe5eEZpJpTZ7JYw/OY1OO2JCmlc/6DN2DISXj+KUYAzRw+GgJioCoorpuCN/OIXyA==}
+  '@streamdown/mermaid@1.0.6':
+    resolution: {integrity: sha512-PIie0hQkzKvBPw7Anh7zYKuPZxYFTXx7DU7cdnK4SNBtXuRPq3YUKUJa1Lo8HucJZ2Hjt8noQ7G9nJu2JO7fIw==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
@@ -18429,7 +18429,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@streamdown/mermaid@1.0.3(react@19.2.5)':
+  '@streamdown/mermaid@1.0.6(react@19.2.5)':
     dependencies:
       mermaid: 11.17.2
       react: 19.2.5
