@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.12](https://github.com/duyet/oma/compare/root-v0.1.11...root-v0.1.12) (2027-01-01)
+
+
+### ✨ Features
+
+* **web:** use painted share cards ([5d00afe](https://github.com/duyet/oma/commit/5d00afef13f5d2e0f6f304a363aa0bcad416eb18))
+
+
+### 🐛 Bug Fixes
+
+* **deps:** drop a duplicated lockfile entry ([a4f96d3](https://github.com/duyet/oma/commit/a4f96d3bb60e8305f8de8626b86049b8e668e09f))
+
 ## [0.1.11](https://github.com/duyet/oma/compare/root-v0.1.10...root-v0.1.11) (2026-12-12)
 
 

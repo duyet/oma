@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.5](https://github.com/duyet/oma/compare/web-v0.0.4...web-v0.0.5) (2027-01-01)
+
+
+### ✨ Features
+
+* **web:** use painted share cards ([5d00afe](https://github.com/duyet/oma/commit/5d00afef13f5d2e0f6f304a363aa0bcad416eb18))
+
 ## [0.0.4](https://github.com/duyet/oma/compare/web-v0.0.3...web-v0.0.4) (2026-09-16)
 
 
