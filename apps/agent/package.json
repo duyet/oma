@@ -64,6 +64,6 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "^0.80.2"
+    "@earendil-works/pi-ai": "^0.99.0"
   }
 }
