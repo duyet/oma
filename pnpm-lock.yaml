@@ -141,7 +141,7 @@ importers:
         version: 0.95.1(zod@4.6.7)
       '@cloudflare/containers':
         specifier: ^0.3.0
-        version: 0.3.0
+        version: 0.3.7
       '@cloudflare/playwright':
         specifier: ^1.3.0
         version: 1.3.0
@@ -2984,8 +2984,8 @@ packages:
   '@cloudflare/containers@0.0.25':
     resolution: {integrity: sha512-41sCUwGPhMMQI/kwksEZXNWe/GZdQoIy8QlgO4NAF68M4y4NN41IXeQ4n2jn4iJ7tHaV4noe7RI75b7T6h2JGg==}
 
-  '@cloudflare/containers@0.3.0':
-    resolution: {integrity: sha512-8HM1NgXThWCTk7SH28QFxqMNLJwl6RrMkj3qd0KvDA59BALsn3mZXNDT94i1JaGZnP4Bc8sPGs1u9UAl/mVUVg==}
+  '@cloudflare/containers@0.3.7':
+    resolution: {integrity: sha512-DM9dm3FnIBSyiSJ1FLavKwl/lk3oAmTaynCzZQ9pZR0ncRPquSxkxd8Nu2MFILxmDDsPkxKsSNEh9mHHMty4Fw==}
 
   '@cloudflare/kv-asset-handler@0.4.2':
     resolution: {integrity: sha512-SIOD2DxrRRwQ+jgzlXCqoEFiKOFqaPjhnNTGKXSRLvp1HiOvapLaFG2kEr9dYQTYe8rKrd9uvDUzmAITeNyaHQ==}
@@ -14274,7 +14274,7 @@ snapshots:
 
   '@cloudflare/containers@0.0.25': {}
 
-  '@cloudflare/containers@0.3.0': {}
+  '@cloudflare/containers@0.3.7': {}
 
   '@cloudflare/kv-asset-handler@0.4.2': {}
 
@@ -14284,7 +14284,7 @@ snapshots:
 
   '@cloudflare/sandbox@0.9.1':
     dependencies:
-      '@cloudflare/containers': 0.3.0
+      '@cloudflare/containers': 0.3.7
       aws4fetch: 1.0.20
       capnweb: 0.6.1
       hono: 4.13.16
