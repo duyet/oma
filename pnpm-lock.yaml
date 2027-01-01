@@ -265,7 +265,7 @@ importers:
     dependencies:
       '@ai-sdk/react':
         specifier: ^3.0.184
-        version: 3.0.347(react@19.2.5)(zod@4.6.7)
+        version: 3.0.359(react@19.2.5)(zod@4.6.7)
       '@duyet/oma-acp-runtime':
         specifier: workspace:*
         version: link:../../packages/acp-runtime
@@ -1941,8 +1941,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/gateway@3.0.249':
-    resolution: {integrity: sha512-2kPRXzc0Zerk4O+/8T7OgNLOZgy7XJ8yPkA2fGjTvGuKyxY3liPQzQSpg4z/BFRnHWCp0ydH884lzJ+PZLMFsg==}
+  '@ai-sdk/gateway@3.0.261':
+    resolution: {integrity: sha512-E+nY1shMtJsl2SKi1GVJcH3wrk/HkcG3BzvqWgRd/lF/PZFZxb6UmYe7SeRGkjKdriyp+2Ut61L3XFtNTahZ3w==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1993,8 +1993,8 @@ packages:
     resolution: {integrity: sha512-/ngMKqKdL9dSlY/eQ3NFDzzFyw0Hix+cbFFlyuKEKcOgpHdBt/spKUvX/i0wGrDLFPYJeVvv3N0j92LxWRL7yQ==}
     engines: {node: '>=18'}
 
-  '@ai-sdk/react@3.0.347':
-    resolution: {integrity: sha512-RMpyrUetrf8QXEPbwAPOEyXMp9EEnfv2FasHMxi06YO5j9FkgcT2HSuC3I3iZ+As1qNn0qPH92p3oq50X6HS5g==}
+  '@ai-sdk/react@3.0.359':
+    resolution: {integrity: sha512-cybw0DQeUQnexDs17dm3fUR1fXI0v1mTjDznAybmFJtOr8hMATHp4dkFhuAb02T9JQmJbe71COreg6NSS+t/Uw==}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^18 || ~19.0.1 || ~19.1.2 || ^19.2.1
@@ -7427,8 +7427,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  ai@6.0.344:
-    resolution: {integrity: sha512-7WHtbFyHDwFFdvf9QYnshaVErZ+6E4psB3ie3+fC2Cf7mFfbEvEvGDd7BtsZ+9bAZh1LSjdishTrxRJCUnQASQ==}
+  ai@6.0.356:
+    resolution: {integrity: sha512-l9IBOvZwiNg4upD4ieta9z2rWsEdtjpRi149Dl7PmwwMMHiq/Mw5SZfY2kp6NWCNmOV65ou1JqsxlERhIqBGXQ==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -12494,11 +12494,11 @@ snapshots:
   '@ai-sdk/gateway@3.0.114(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.10
-      '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
+      '@ai-sdk/provider-utils': 4.0.67(zod@4.6.7)
       '@vercel/oidc': 3.2.0
       zod: 4.6.7
 
-  '@ai-sdk/gateway@3.0.249(zod@4.6.7)':
+  '@ai-sdk/gateway@3.0.261(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
@@ -12557,10 +12557,10 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/react@3.0.347(react@19.2.5)(zod@4.6.7)':
+  '@ai-sdk/react@3.0.359(react@19.2.5)(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
-      ai: 6.0.344(zod@4.6.7)
+      ai: 6.0.356(zod@4.6.7)
       react: 19.2.5
       swr: 2.5.1(react@19.2.5)
       throttleit: 2.1.0
@@ -18883,9 +18883,9 @@ snapshots:
       '@opentelemetry/api': 1.9.0
       zod: 4.6.7
 
-  ai@6.0.344(zod@4.6.7):
+  ai@6.0.356(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 3.0.249(zod@4.6.7)
+      '@ai-sdk/gateway': 3.0.261(zod@4.6.7)
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       '@opentelemetry/api': 1.10.0
