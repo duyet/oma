@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.6](https://github.com/duyet/oma/compare/web-v0.0.5...web-v0.0.6) (2027-01-01)
+
+
+### ✨ Features
+
+* **web:** put the sand pile on the share card ([a08101f](https://github.com/duyet/oma/commit/a08101f33f106f2388e3a8cbf54e5c20cd745c1d))
+
 ## [0.0.5](https://github.com/duyet/oma/compare/web-v0.0.4...web-v0.0.5) (2027-01-01)
 
 
