@@ -131,8 +131,8 @@ importers:
         specifier: ^3.0.69
         version: 3.0.150(zod@4.6.7)
       '@ai-sdk/mcp':
-        specifier: 1.0.37
-        version: 1.0.37(zod@4.6.7)
+        specifier: 1.0.110
+        version: 1.0.110(zod@4.6.7)
       '@anthropic-ai/claude-agent-sdk':
         specifier: ^0.3.199
         version: 0.3.358(@anthropic-ai/sdk@0.95.1(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@10.2.2)(zod@4.6.7))(zod@4.6.7)
@@ -1947,8 +1947,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/mcp@1.0.37':
-    resolution: {integrity: sha512-kcR00X0A7mqV6BeSo+22Ir3qVqxJaeTO12ChCgGViwvAICVwT2x6mW3bRsOWItY5sYM0RekzGLVz7428ETL4+g==}
+  '@ai-sdk/mcp@1.0.110':
+    resolution: {integrity: sha512-e6Tj//R22fuBNff55v4z+UoL6tJKGmiSOLKJlCR3rmdi60c1yEES+FrtUgVA5AoSCul3b3jBqx6nW6C2I4qrvQ==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1981,10 +1981,6 @@ packages:
 
   '@ai-sdk/provider@3.0.8':
     resolution: {integrity: sha512-oGMAgGoQdBXbZqNG0Ze56CHjDZ1IDYOwGYxYjO5KLSlz5HiNQ9udIXsPZ61VWaHGZ5XW/jyjmr6t2xz2jGVwbQ==}
-    engines: {node: '>=18'}
-
-  '@ai-sdk/provider@3.0.9':
-    resolution: {integrity: sha512-/ngMKqKdL9dSlY/eQ3NFDzzFyw0Hix+cbFFlyuKEKcOgpHdBt/spKUvX/i0wGrDLFPYJeVvv3N0j92LxWRL7yQ==}
     engines: {node: '>=18'}
 
   '@ai-sdk/react@3.0.359':
@@ -12586,10 +12582,11 @@ snapshots:
       '@vercel/oidc': 3.1.0
       zod: 4.6.7
 
-  '@ai-sdk/mcp@1.0.37(zod@4.6.7)':
+  '@ai-sdk/mcp@1.0.110(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 3.0.9
-      '@ai-sdk/provider-utils': 4.0.67(zod@4.6.7)
+      '@ai-sdk/provider': 3.0.19
+      '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
+      cross-spawn: 7.0.6
       pkce-challenge: 5.0.1
       zod: 4.6.7
 
@@ -12624,10 +12621,6 @@ snapshots:
       json-schema: 0.4.0
 
   '@ai-sdk/provider@3.0.8':
-    dependencies:
-      json-schema: 0.4.0
-
-  '@ai-sdk/provider@3.0.9':
     dependencies:
       json-schema: 0.4.0
 
