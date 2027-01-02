@@ -111,7 +111,7 @@ importers:
         version: 0.8.4
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
       jsonc-parser:
         specifier: ^3.3.1
         version: 3.3.1
@@ -249,7 +249,7 @@ importers:
         version: 6.0.0
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
       nanoid:
         specifier: ^5.1.16
         version: 5.1.16
@@ -498,7 +498,7 @@ importers:
         version: link:../../packages/tenant-dbs-store
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
 
   apps/k8s-bridge:
     dependencies:
@@ -507,7 +507,7 @@ importers:
         version: link:../../packages/sandbox-sdk
       '@hono/node-server':
         specifier: ^2.1.9
-        version: 2.1.9(hono@4.13.16)
+        version: 2.1.9(hono@4.13.28)
       '@kubernetes/client-node':
         specifier: ^1.0.0
         version: 1.4.0(supports-color@10.2.2)
@@ -516,7 +516,7 @@ importers:
         version: 16.6.1
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
     devDependencies:
       '@types/node':
         specifier: ^26.6.6
@@ -658,7 +658,7 @@ importers:
         version: 0.8.4
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
       nanoid:
         specifier: ^5.1.16
         version: 5.1.16
@@ -805,7 +805,7 @@ importers:
         version: link:../../packages/sandbox-sdk
       '@hono/node-server':
         specifier: ^2.1.9
-        version: 2.1.9(hono@4.13.16)
+        version: 2.1.9(hono@4.13.28)
       ai:
         specifier: ^6.0.158
         version: 6.0.158(zod@4.6.7)
@@ -823,7 +823,7 @@ importers:
         version: 9.1.0
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
       nanoid:
         specifier: ^5.1.16
         version: 5.1.16
@@ -1015,7 +1015,7 @@ importers:
     dependencies:
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
 
   packages/auth-config:
     dependencies:
@@ -1364,7 +1364,7 @@ importers:
         version: 0.8.4
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
       nanoid:
         specifier: ^5.1.16
         version: 5.1.16
@@ -1548,7 +1548,7 @@ importers:
         version: 1.40.0
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
       pino:
         specifier: ^9.0.0
         version: 9.14.0
@@ -1629,7 +1629,7 @@ importers:
     dependencies:
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
 
   packages/sandbox-sdk:
     dependencies:
@@ -1769,7 +1769,7 @@ importers:
         version: link:../vaults-store
       hono:
         specifier: ^4.13.16
-        version: 4.13.16
+        version: 4.13.28
 
   packages/session-runtime:
     dependencies:
@@ -9301,8 +9301,8 @@ packages:
     resolution: {integrity: sha512-eSmmWE5bZTK2Nou4g0AI3zZ9rswp7GRKoKXS1BLUkvPviOqs4YTN1djQIqrXy9k5gEtdLPy86JjRwsNM9tnDcA==}
     engines: {node: '>=0.10.0'}
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   hpagent@1.2.0:
@@ -14328,7 +14328,7 @@ snapshots:
       '@cloudflare/containers': 0.3.7
       aws4fetch: 1.0.20
       capnweb: 0.6.1
-      hono: 4.13.16
+      hono: 4.13.28
 
   '@cloudflare/unenv-preset@2.16.0(unenv@2.0.0-rc.24)(workerd@1.20260415.1)':
     dependencies:
@@ -14945,13 +14945,13 @@ snapshots:
       protobufjs: 7.6.6
       yargs: 17.7.3
 
-  '@hono/node-server@1.19.20(hono@4.13.16)':
+  '@hono/node-server@1.19.20(hono@4.13.28)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.28
 
-  '@hono/node-server@2.1.9(hono@4.13.16)':
+  '@hono/node-server@2.1.9(hono@4.13.28)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.28
 
   '@hookform/resolvers@7.0.6(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1)(ajv@8.20.0)(react-hook-form@7.92.0(@types/react@19.2.14)(react@19.2.5))(typebox@1.3.27)(zod@4.6.7)':
     dependencies:
@@ -15339,7 +15339,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.3(supports-color@10.2.2)(zod@3.25.76)':
     dependencies:
-      '@hono/node-server': 1.19.20(hono@4.13.16)
+      '@hono/node-server': 1.19.20(hono@4.13.28)
       ajv: 8.20.0
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -15349,7 +15349,7 @@ snapshots:
       eventsource-parser: 3.1.2
       express: 5.3.0(supports-color@10.2.2)
       express-rate-limit: 8.7.4(express@5.3.0(supports-color@10.2.2))(supports-color@10.2.2)
-      hono: 4.13.16
+      hono: 4.13.28
       jose: 6.2.17
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -15361,7 +15361,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.3(supports-color@10.2.2)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 1.19.20(hono@4.13.16)
+      '@hono/node-server': 1.19.20(hono@4.13.28)
       ajv: 8.20.0
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -15371,7 +15371,7 @@ snapshots:
       eventsource-parser: 3.1.2
       express: 5.3.0(supports-color@10.2.2)
       express-rate-limit: 8.7.4(express@5.3.0(supports-color@10.2.2))(supports-color@10.2.2)
-      hono: 4.13.16
+      hono: 4.13.28
       jose: 6.2.17
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -21127,7 +21127,7 @@ snapshots:
     dependencies:
       parse-passwd: 1.0.0
 
-  hono@4.13.16: {}
+  hono@4.13.28: {}
 
   hpagent@1.2.0: {}
 
