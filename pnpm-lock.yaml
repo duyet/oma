@@ -108,7 +108,7 @@ importers:
         version: 0.31.10
       fflate:
         specifier: ^0.8.2
-        version: 0.8.2
+        version: 0.8.4
       hono:
         specifier: ^4.13.16
         version: 4.13.16
@@ -655,7 +655,7 @@ importers:
         version: link:../../packages/sandbox-sdk
       fflate:
         specifier: ^0.8.2
-        version: 0.8.2
+        version: 0.8.4
       hono:
         specifier: ^4.13.16
         version: 4.13.16
@@ -1361,7 +1361,7 @@ importers:
         version: link:../vaults-store
       fflate:
         specifier: ^0.8.2
-        version: 0.8.2
+        version: 0.8.4
       hono:
         specifier: ^4.13.16
         version: 4.13.16
@@ -8927,8 +8927,8 @@ packages:
     resolution: {integrity: sha512-7yAQpD2UMJzLi1Dqv7qFYnPbaPx7ZfFK6PiIxQ4PfkGPyNyl2Ugx+a/umUonmKqjhM4DnfbMvdX6otXq83soQQ==}
     engines: {node: ^12.20 || >= 14.13}
 
-  fflate@0.8.2:
-    resolution: {integrity: sha512-cPJU47OaAoCbg0pBvzsgpTPhmhqI5eJjh/JIu8tPj5q+T7iLvW/JAYUqmE7KOB4R1ZyEhzBaIQpQpardBF5z8A==}
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
 
   figures@6.1.0:
     resolution: {integrity: sha512-d+l3qxjSesT4V7v2fh+QnmFnUWv9lSpjarhShNTgBOfA0ttejbQUAlHLitbjkoRiDulW0OPoQPYIGhIC8ohejg==}
@@ -20548,7 +20548,7 @@ snapshots:
       node-domexception: 1.0.0
       web-streams-polyfill: 3.3.3
 
-  fflate@0.8.2: {}
+  fflate@0.8.4: {}
 
   figures@6.1.0:
     dependencies:
